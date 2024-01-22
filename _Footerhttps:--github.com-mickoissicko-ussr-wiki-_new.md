@@ -1,0 +1,1 @@
+this wiki has moved | [mick's space](https://mick.gdn/dir.html)

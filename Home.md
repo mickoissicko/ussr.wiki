@@ -5,3 +5,5 @@ Hi, welcome to the Wiki page! If you are wondering about how to install the USSR
 * [Setting up Packetriot](https://github.com/mickoissicko/ussr/wiki/Setting-up-Packetriot)
 * [Running the USSR](https://github.com/mickoissicko/ussr/wiki/Setting-up-the-USSR)
 * [Port-forwarding using NGROK](https://github.com/mickoissicko/ussr/wiki/Using-NGROK)
+
+A better guide is coming soon, I will be updating these pages.

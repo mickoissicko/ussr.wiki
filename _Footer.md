@@ -1,1 +1,1 @@
-this wiki has moved | [mick's space](https://mick.gdn/dir.html)
+this wiki has moved | [new wiki](https://mick.gdn/wiki/ussr.html)

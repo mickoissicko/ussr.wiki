@@ -3,7 +3,7 @@
 ## Archlinux installation
 This guide assumes you have basic Archlinux & overall Linux experience. Please fix the issue yourself if you encounter any.
 
- **Let's install Python & dependencies**
+Step 1 **Let's install Python & dependencies**
 
 `$ sudo pacman -S python`
 
@@ -17,7 +17,7 @@ This guide assumes you have basic Archlinux & overall Linux experience. Please f
 
 `$ ./install.sh`
 
-**Running the USSR**
+Step 2 **Running the USSR**
 
 `$ cd server-arch`
 
@@ -26,13 +26,13 @@ This guide assumes you have basic Archlinux & overall Linux experience. Please f
 > ussr-ssl.py is optional, use the SSL version if you want HTTPS instead of HTTP. It doesn't matter if you will use Pktriot, though.
 
 ## Windows installation
-**Python**
+Step 1 **Python**
 
 Download [Python 3.9.10](https://www.python.org/downloads/)
 
 Run the installer, disable PATH limit, and add Python to PATH, it should be in the installer options; if it is not, refer to this [tutorial](https://www.youtube.com/watch?v=Y2q_b4ugPWk)
 
-**Dependencies**
+Step 2 **Dependencies**
 Open an elevated command prompt window in the ussr directory.
 
 `$ cd ussr-xyz`

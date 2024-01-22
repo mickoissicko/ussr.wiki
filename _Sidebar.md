@@ -4,4 +4,4 @@
 * [Running the USSR](https://github.com/mickoissicko/ussr/wiki/Setting-up-the-USSR)
 * [Port-forwarding using NGROK](https://github.com/mickoissicko/ussr/wiki/Using-NGROK)
 
-> Check out my website! [mick's space](https://mick.gdn)
+> THIS WIKI WILL MOVE [mick's software wiki](https://mick.gdn/wiki/dir.html)

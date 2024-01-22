@@ -24,3 +24,24 @@ This guide assumes you have basic Archlinux & overall Linux experience. Please f
 `$ sudo python ussr(-ssl).py`
 
 > ussr-ssl.py is optional, use the SSL version if you want HTTPS instead of HTTP. It doesn't matter if you will use Pktriot, though.
+
+## Windows installation
+**Python**
+
+Download [Python 3.9.10](https://www.python.org/downloads/)
+
+Run the installer, disable PATH limit, and add Python to PATH, it should be in the installer options; if it is not, refer to this [tutorial](https://www.youtube.com/watch?v=Y2q_b4ugPWk)
+
+**Dependencies**
+Open an elevated command prompt window in the ussr directory.
+
+`$ cd ussr-xyz`
+
+> no need for this if you are already in the directory
+
+> not explaining what 'xyz' is, scroll up
+
+`$ cd windows`
+
+`$ "install.bat"`
+

@@ -1,7 +1,7 @@
 # Installing PKTRIOT
 
 ## Archlinux installation
-**Installing Packetriot to expose the Flask app to your friends (friends..?)**
+Step 1 **Installing Packetriot to expose the Flask app to your friends (friends..?)**
 
 `$ cd ~/path/to/ussr/directory`
 
@@ -29,7 +29,7 @@ This will log you in, it may say 'permission denied'. To fix this, run:
 `$ sudo pktriot http 80` for ussr.py
 
 ## Windows installation
-**Installing Packetriot**
+Step 1 **Installing Packetriot**
 
 Head over to [Packetriot](https://packetriot.com/) and make an account, once done, proceed.
 
